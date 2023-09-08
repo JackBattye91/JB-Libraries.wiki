@@ -4,5 +4,4 @@
 |1|Calendar|Google|
 |2|NoSql Database|Cosmos|
 |3|Weather|BBC Weather|
-|4|Sql Database|N/A|
-|5|Sql Database|Sqlite|
+|4|Sql Database|Sqlite|
