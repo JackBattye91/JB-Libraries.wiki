@@ -16,7 +16,8 @@ This will allow the SPA to run.
 
 ### Get Run Script OS
 Sometimes the `run-script-os` will be missing, to install this use the following commands:
-
-`npm config set struct-ssl false`
-`npm install --save-dev run-script-os`
-`npm config set struct-ssl true`
+```
+npm config set strict-ssl false
+npm install --save-dev run-script-os
+npm config set strict-ssl true
+```
