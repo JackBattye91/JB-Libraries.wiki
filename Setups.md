@@ -1,7 +1,5 @@
-# Setups
-
-## Angular Setup
-### Edit Package JSON
+# Angular Setup
+## Edit Package JSON
 Navigate to the `package.json` file which is located in the `ClientApp` Folder
 
 In this file replace the line starting with `start:windows` with:
@@ -14,7 +12,7 @@ then replace the line starting with `start:default` with:
 ```
 This will allow the SPA to run.
 
-### Get Run Script OS
+## Get Run Script OS
 Sometimes the `run-script-os` will be missing, to install this use the following commands:
 ```
 npm config set strict-ssl false
