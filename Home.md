@@ -1,2 +1,3 @@
-Welcome to the JB-Libraries wiki!
+Welcome to the JB Libraries Wiki
+
 
