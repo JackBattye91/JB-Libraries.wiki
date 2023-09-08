@@ -1,7 +1,8 @@
 |Scope|Library Name|
-|-:|-|
-|0|Common|
-|1|Calendar|
-|2|NoSql Database|
-|3|Weather|
-|4|Sql Database|
+|-:|-|-|
+|0|Common|NA|
+|1|Calendar|NA|
+|2|NoSql Database|NA|
+|3|Weather|NA|
+|4|Sql Database|NA|
+|4|Sql Database|Sqlite|
