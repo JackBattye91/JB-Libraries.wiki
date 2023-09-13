@@ -1,7 +1,7 @@
 # Variables
 Public variables should use Pascal case (`VariableName`) where local variables should use camel case (`variableName`).
 
-`var` should be avoided in favour of solid data types to avoid confusion.
+`var` should be avoided in favour of explicit data types to avoid confusion.
 
 ## Enums
 Enums should:
