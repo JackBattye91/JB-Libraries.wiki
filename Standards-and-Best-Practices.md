@@ -1,7 +1,7 @@
 # Variables
 Public variables should use Pascal case (`VariableName`) where local variables should use camel case (`variableName`).
 
-`var` should be avoided in favour of explicit data types to avoid confusion.
+`var` should be avoided in favour of solid data types to avoid confusion.
 
 ## Enums
 Enums should:
@@ -26,7 +26,8 @@ public enum EState {
 ## Strings
 When handling strings use `StringBuilder` to join and edit strings. Doing this help prevent memory leaks.
 
-When creating string prefixes such as `@` and `$` can be used to include variables.
+When creating string prefixes such as `@` can be used to include variables.
+
 ### Example
 ```
 StringBuilder builder = new StringBuilder();
@@ -69,10 +70,16 @@ Function should:
 - prefix parameter names with `p`
 - return an interface or generic data type
 
+
 ### Example
 ```
-public void Function(bool pVariable1)
+public void Function(bool pVariable1) {
    int value = 4;
-   ...
+   try {
+      
+   }
+   catch (Exception ex) {
+
+   }
 }
 ```
