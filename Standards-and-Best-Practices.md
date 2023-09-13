@@ -68,18 +68,30 @@ public class Car : ICar {
 Function should:
 - use Pascal case naming
 - prefix parameter names with `p`
-- return an interface or generic data type
-
+- returning a `IReturnCode` with the type
+- contain a `IReturnCode` variable to be returned
+- contain try catch blocks to 
 
 ### Example
 ```
-public void Function(bool pVariable1) {
-   int value = 4;
+public JB.Common.IReturnCode<bool> FunctionName(bool pPropertyName) {
+   JB.Common.IReturnCode<bool> rc = new JB.Common.ReturnCode<bool>();
+   bool boolVariable = false;
+
    try {
-      
+      if (rc.Success) {
+         boolVariable = true;
+      }
    }
    catch (Exception ex) {
-
+      rc.ErrorCode = ErrorCodes.FUNCTION_NAME_FAILED;
+      rc.Errors.Add(new JB.Common.Error(rc.ErrorCode, ex));
    }
+
+   if (rc.Success) {
+      rc.Data = boolVariable;
+   }
+
+   return rc;
 }
 ```
