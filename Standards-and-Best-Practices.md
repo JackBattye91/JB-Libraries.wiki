@@ -39,7 +39,7 @@ builder.ToString();
 `@"The car make is {car.Make}"`
 
 # Interfaces
-Interfaces should be prefixed with `I` to distingust them from classes.
+Interfaces should be prefixed with `I` to distinguishing them from classes and be in a file with the same name.
 
 ### Example
 ```
