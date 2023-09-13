@@ -80,7 +80,7 @@ public JB.Common.IReturnCode<bool> FunctionName(bool pPropertyName) {
 
    try {
       if (rc.Success) {
-         boolVariable = true;
+         boolVariable = pPropertyName;
       }
    }
    catch (Exception ex) {
