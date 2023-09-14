@@ -26,7 +26,7 @@ public enum EState {
 ## Strings
 When handling strings use `StringBuilder` to join and edit strings. Doing this help prevent memory leaks.
 
-When creating string prefixes such as `@` can be used to include variables.
+When creating string prefixes such as `$` can be used to include variables.
 
 ### Example
 ```
