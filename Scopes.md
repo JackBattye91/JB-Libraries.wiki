@@ -5,3 +5,4 @@
 |2|NoSql Database|Cosmos|
 |3|Weather|BBC Weather|
 |4|Sql Database|Sqlite|
+|5|Search|Binary|
